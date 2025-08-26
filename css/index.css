@@ -1,0 +1,261 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../font/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: 'Montserrat', serif;
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    user-select: none;
+    -webkit-user-select: none; /* Для Safari и старых версий Chrome */
+    -moz-user-select: none;    /* Для Firefox */
+    -ms-user-select: none;     /* Для IE/Edge */
+}
+
+body {
+    height: 100vh;
+}
+
+.container {
+    height: 100vh;
+    /*background: #2E3192;*/
+    background: url("../img/bg.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 900px;
+    height: 500px;
+    /*background: linear-gradient(0deg, #00FFE9, #2E3192);*/
+    background: #FFFFFF10;
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7);
+    padding: 30px 30px 0 30px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links>a {
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    position: relative;
+}
+
+.links>a::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: white;
+    transition: width 0.7s;
+}
+
+.links>a:hover::before {
+    width: 100%;
+}
+
+.links>a:active {
+    color: white;
+}
+
+.search {
+    position: relative;
+}
+
+.search>label {
+    display: flex;
+    align-items: center;
+    background: #00000030;
+    border-radius: 100px;
+    transition: transform 0.3s;
+}
+
+.search>label:hover {
+    transform: translateY(-5px);
+}
+
+.search>label>input::placeholder {
+    color: #FFFFFF88;
+}
+
+.search>label>img {
+    width: 15px;
+    padding: 10px;
+}
+
+.search>label>input {
+    background: none;
+    border: none;
+    outline: none;
+    padding-right: 20px;
+}
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 5px;
+    width: 200px;
+    display: none;
+    z-index: 1000;
+}
+
+.search-result-item {
+    padding: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.search-result-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.no-results {
+    padding: 8px;
+    color: #ff6b6b;
+    text-align: center;
+}
+
+
+
+.flexbox {
+    display: flex;
+    justify-content: space-between;
+    z-index: 50;
+}
+
+.flex-item-left {
+    padding-left: 10px;
+    padding-top: 100px;
+    width: 350px;
+}
+
+.flex-item-left>p {
+    font-size: 12px;
+}
+
+.flex-item-left>h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.experience {
+    font-weight: bold;
+    margin-bottom: 40px;
+    animation: textP 2s infinite linear;
+}
+
+.specialization {
+    animation: textP 2s infinite linear;
+}
+
+@keyframes textP {
+    0% {
+        color: white;
+    }
+    50% {
+        color: #00FFE9;
+    }
+    100% {
+        color: white;
+    }
+}
+
+.flex-item-right {
+    padding-top: 80px;
+}
+
+.flex-item-right>a {
+    display: block;
+    text-align: right;
+    padding: 7px 0;
+    font-size: 12px;
+    color: white;
+    transition: padding-right 0.7s;
+}
+
+.flex-item-right>a:hover {
+    padding-right: 15px;
+}
+
+.flex-item-right>a:hover::after {
+    content: "→";
+    position: absolute;
+    margin-left: 5px;
+}
+
+
+.photo {
+    position: absolute;
+    top: -50px;
+    left: 350px;
+    pointer-events: none;
+}
+
+.photo>img {
+    width: 400px;
+    z-index: 1;
+    transition: transform 0.7s;
+}
+
+.card:hover .photo>img {
+    transform: scale(1.2);
+}
+
+.search-highlight {
+    background-color: rgba(0, 255, 233, 0.3);
+    border-radius: 3px;
+    padding: 0 2px;
+}
+
+@media (max-width: 950px) {
+    .photo {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    .card {
+        height: 95vh;
+        width: 100%;
+    }
+    .flexbox {
+        display: block;
+    }
+}
+
+.container {
+    position: relative;
+}
+
+

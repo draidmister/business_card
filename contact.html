@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Визитка</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card card1 vanilla">
+            <div class="menu">
+                <div class="links">
+                    <a href="index.html">Главная</a>
+                    <a href="portfolio.html">Мои работы</a>
+                    <a href="contact.html">Контакты</a>
+                </div>
+                <div class="social-networks">
+                    <a href="#"><img src="img/icons/icon%20(1).png" alt=""></a>
+                    <a href="#"><img src="img/icons/icon%20(5).png" alt=""></a>
+                    <a href="#"><img src="img/icons/icon%20(6).png" alt=""></a>
+                </div>
+            </div>
+            <div class="flexbox">
+                <div class="item_left">
+                    <h2>Обратная связь</h2>
+                    <p>Запишитесь для бесплатной констультации.<br>Свяжусь с вами в ближайшее время.</p>
+                    <form action="#" method="post" enctype="multipart/form-data">
+                        <!--<p>Имя</p>-->
+                        <input type="text" name="name" placeholder="Имя" maxlength="30" autocomplete="off">
+                        <!--<p>Телефон</p>-->
+                        <input type="tel" name="telephone" placeholder="Телефон" id="phone-input" autocomplete="off">
+                        <!--<p>Сообщение</p>-->
+                        <input type="text" name="message" placeholder="Сообщение" maxlength="100" autocomplete="off">
+                        <div class="buttons">
+                            <button type="submit">Отправить</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="item_right vanilla">
+                    <h2>Контакты</h2>
+                    <div class="li">
+                        <img src="img/icons/icon%20(4).png" alt="">
+                        <p>vostrukhin-artem@mail.ru</p>
+                    </div>
+                    <div class="li">
+                        <img src="img/icons/icon%20(1).png" alt="">
+                        <p>+7 987 985 50 70</p>
+                    </div>
+                    <div class="li">
+                        <img src="img/icons/icon%20(3).png" alt="">
+                        <p>г. Самара</p>
+                    </div>
+                    <div class="li">
+                        <img src="img/icons/icon%20(2).png" alt="">
+                        <p>8:00 - 17:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
